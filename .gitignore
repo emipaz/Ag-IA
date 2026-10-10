@@ -1,0 +1,13 @@
+
+# Ignore virtual environment directories
+.venv/
+
+# Ignore Python bytecode files
+
+__pycache__/*.py[cod]
+
+# other files to ignore
+*.log
+
+# Ignore environment variable files
+.env
