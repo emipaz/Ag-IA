@@ -38,3 +38,11 @@ La activación manual del entorno es opcional. Si la necesitás, ejecutá:
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
+
+## Utilidades personales compartidas
+
+Los cuadernos personales en español importan `utils_emi.py`, ubicado en la raíz
+del proyecto. El módulo reúne utilidades reutilizables de los laboratorios
+(SQLite, datos, imágenes, llamadas a modelos y visualización) para evitar
+mantener copias por carpeta. Los archivos originales `utils.py` de cada
+laboratorio se conservan sin modificaciones.
