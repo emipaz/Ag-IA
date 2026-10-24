@@ -37,7 +37,6 @@ dependencies = [
     "textstat>=0.7.13",
     "tinydb>=4.9.0",
     "uvicorn>=0.54.0",
-    "vertexai>=1.71.1",
     "wikipedia>=1.4.0",
 ]
 
@@ -47,3 +46,8 @@ agentic-ai-deeplearnind-ai = "agentic_ai_deeplearnind_ai:main"
 [build-system]
 requires = ["uv_build>=0.12.19,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "dlai-grader>=2.3.0",
+]

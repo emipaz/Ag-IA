@@ -8,7 +8,9 @@ openai
 qrcode
 tavily-python>=0.7.12
 textstat
-vertexai
+´
+# vertexai  
+# con vulnerabilities, see y version sin vulnerabilities incopatible con aisuite 0.1.11
 
 # === Web Framework + API ===
 fastapi
